@@ -1,14 +1,16 @@
 # process-exporter
 Prometheus exporter that mines /proc to report on selected processes.
 
-[![Build Status](https://github.com/xmidt-org/process-exporter/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/process-exporter/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/process-exporter/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/process-exporter?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/process-exporter)](https://goreportcard.com/report/github.com/xmidt-org/process-exporter)
-[![MIT License](http://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/xmidt-org/process-exporter/blob/main/LICENSE)
-[![Release](https://img.shields.io/github/release/xmidt-org/process-exporter.svg?style=flat-square")][release]
+[![Build Status](https://github.com/rdkcentral/process-exporter/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/process-exporter/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/process-exporter)](https://goreportcard.com/report/github.com/rdkcentral/process-exporter)
+[![MIT License](http://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rdkcentral/process-exporter/blob/main/LICENSE)
+[![Release](https://img.shields.io/github/release/rdkcentral/process-exporter.svg?style=flat-square")][release]
 [![Powered By: GoReleaser](https://img.shields.io/badge/powered%20by-goreleaser-green.svg?branch=master)](https://github.com/goreleaser)
 
-[release]: https://github.com/xmidt-org/process-exporter/releases/latest
+> [!NOTE]
+> This repository moved from [xmidt-org/process-exporter](https://github.com/xmidt-org/process-exporter).
+
+[release]: https://github.com/rdkcentral/process-exporter/releases/latest
 
 Some apps are impractical to instrument directly, either because you
 don't control the code or they're written in a language that isn't easy to
